@@ -1,7 +1,7 @@
 {
  "script_version": "2026-12-19.2",
- "scan_started_at": "2026-12-28T06:40:09Z",
- "generated_at": "2026-12-28T06:47:12Z",
+ "scan_started_at": "2026-12-28T07:40:01Z",
+ "generated_at": "2026-12-28T07:47:02Z",
  "source": "Hyperliquid public API: info clearinghouseState (positions, liquidationPx), info metaAndAssetCtxs (open interest, mark), info allMids (price). No StalkChain, no keys.",
  "whale_definition": {
   "min_position_usd": 250000,
@@ -20,968 +20,1000 @@
  "wallets_failed": 0,
  "wallets_failed_prior_usd": null,
  "retry_pass": null,
- "scan_seconds": 423,
+ "scan_seconds": 421,
  "problems": [],
  "coins": {
   "BTC": {
-   "price": 48339.5,
-   "open_interest_usd": 2437207424,
-   "whale_long_usd": 542787153,
-   "whale_short_usd": 679119630,
-   "vault_long_usd": 7373947,
-   "vault_short_usd": 2315712,
-   "long_coverage_pct": 22.27,
-   "short_coverage_pct": 27.86,
-   "long_wallets": 49,
-   "short_wallets": 78,
-   "positions_without_liq_price": 18,
+   "price": 47715.5,
+   "open_interest_usd": 2417587035,
+   "whale_long_usd": 548889811,
+   "whale_short_usd": 667891614,
+   "vault_long_usd": 7314833,
+   "vault_short_usd": 2293344,
+   "long_coverage_pct": 22.7,
+   "short_coverage_pct": 27.63,
+   "long_wallets": 50,
+   "short_wallets": 81,
+   "positions_without_liq_price": 20,
    "levels": [
     {
      "side": "long",
-     "price": 45636.2,
-     "distance_pct": -5.59,
-     "size_usd": 1013985,
+     "price": 45636.8,
+     "distance_pct": -4.36,
+     "size_usd": 1004997,
      "wallets": 1,
-     "largest_wallet_usd": 1013985
+     "largest_wallet_usd": 1004997
     },
     {
      "side": "long",
-     "price": 44523.6,
-     "distance_pct": -7.89,
-     "size_usd": 15670579,
-     "wallets": 1,
-     "largest_wallet_usd": 15670579
-    },
-    {
-     "side": "long",
-     "price": 44238.7,
-     "distance_pct": -8.48,
-     "size_usd": 109102022,
-     "wallets": 2,
-     "largest_wallet_usd": 79584029
-    },
-    {
-     "side": "long",
-     "price": 42421.1,
-     "distance_pct": -12.24,
-     "size_usd": 602401,
-     "wallets": 1,
-     "largest_wallet_usd": 602401
-    },
-    {
-     "side": "long",
-     "price": 41511.4,
-     "distance_pct": -14.13,
-     "size_usd": 966060,
-     "wallets": 1,
-     "largest_wallet_usd": 966060
-    },
-    {
-     "side": "long",
-     "price": 40602.0,
-     "distance_pct": -16.01,
-     "size_usd": 58235622,
-     "wallets": 1,
-     "largest_wallet_usd": 58235622
-    },
-    {
-     "side": "long",
-     "price": 38795.4,
-     "distance_pct": -19.74,
-     "size_usd": 10618203,
-     "wallets": 1,
-     "largest_wallet_usd": 10618203
-    },
-    {
-     "side": "long",
-     "price": 38289.8,
-     "distance_pct": -20.79,
-     "size_usd": 31399470,
-     "wallets": 2,
-     "largest_wallet_usd": 27536670
-    },
-    {
-     "side": "long",
-     "price": 34437.3,
-     "distance_pct": -28.76,
-     "size_usd": 123941596,
-     "wallets": 5,
-     "largest_wallet_usd": 71433355
-    },
-    {
-     "side": "long",
-     "price": 31802.2,
-     "distance_pct": -34.21,
-     "size_usd": 19301200,
-     "wallets": 1,
-     "largest_wallet_usd": 19301200
-    },
-    {
-     "side": "long",
-     "price": 30385.6,
-     "distance_pct": -37.14,
-     "size_usd": 50930358,
+     "price": 44485.0,
+     "distance_pct": -6.77,
+     "size_usd": 135689739,
      "wallets": 3,
-     "largest_wallet_usd": 28940400
+     "largest_wallet_usd": 91024396
     },
     {
      "side": "long",
-     "price": 28273.6,
-     "distance_pct": -41.51,
-     "size_usd": 9867018,
+     "price": 42421.8,
+     "distance_pct": -11.09,
+     "size_usd": 597738,
      "wallets": 1,
-     "largest_wallet_usd": 9867018
+     "largest_wallet_usd": 597738
     },
     {
      "side": "long",
-     "price": 24917.9,
-     "distance_pct": -48.45,
-     "size_usd": 6026500,
+     "price": 41512.0,
+     "distance_pct": -13.0,
+     "size_usd": 955160,
      "wallets": 1,
-     "largest_wallet_usd": 6026500
+     "largest_wallet_usd": 955160
     },
     {
      "side": "long",
-     "price": 22384.3,
-     "distance_pct": -53.69,
-     "size_usd": 10882473,
+     "price": 40602.6,
+     "distance_pct": -14.91,
+     "size_usd": 57782126,
+     "wallets": 1,
+     "largest_wallet_usd": 57782126
+    },
+    {
+     "side": "long",
+     "price": 38808.0,
+     "distance_pct": -18.67,
+     "size_usd": 14356331,
+     "wallets": 2,
+     "largest_wallet_usd": 10527771
+    },
+    {
+     "side": "long",
+     "price": 38259.6,
+     "distance_pct": -19.82,
+     "size_usd": 27331926,
+     "wallets": 1,
+     "largest_wallet_usd": 27331926
+    },
+    {
+     "side": "long",
+     "price": 35940.5,
+     "distance_pct": -24.68,
+     "size_usd": 19899938,
+     "wallets": 2,
+     "largest_wallet_usd": 14888671
+    },
+    {
+     "side": "long",
+     "price": 34102.5,
+     "distance_pct": -28.53,
+     "size_usd": 102959119,
      "wallets": 3,
-     "largest_wallet_usd": 6881782
+     "largest_wallet_usd": 70801568
     },
     {
      "side": "long",
-     "price": 21426.9,
-     "distance_pct": -55.67,
-     "size_usd": 12862393,
+     "price": 31688.6,
+     "distance_pct": -33.59,
+     "size_usd": 33510200,
      "wallets": 2,
-     "largest_wallet_usd": 9677629
+     "largest_wallet_usd": 19128800
     },
     {
      "side": "long",
-     "price": 15711.6,
-     "distance_pct": -67.5,
-     "size_usd": 9665600,
-     "wallets": 1,
-     "largest_wallet_usd": 9665600
-    },
-    {
-     "side": "long",
-     "price": 14163.6,
-     "distance_pct": -70.7,
-     "size_usd": 15497158,
-     "wallets": 1,
-     "largest_wallet_usd": 15497158
-    },
-    {
-     "side": "long",
-     "price": 5782.61,
-     "distance_pct": -88.04,
-     "size_usd": 6551398,
+     "price": 30150.5,
+     "distance_pct": -36.81,
+     "size_usd": 36124977,
      "wallets": 2,
-     "largest_wallet_usd": 4531370
+     "largest_wallet_usd": 28685400
     },
     {
      "side": "long",
-     "price": 520.636,
-     "distance_pct": -98.92,
-     "size_usd": 8456525,
+     "price": 28274.2,
+     "distance_pct": -40.74,
+     "size_usd": 9764516,
      "wallets": 1,
-     "largest_wallet_usd": 8456525
+     "largest_wallet_usd": 9764516
     },
     {
-     "side": "short",
-     "price": 51352.2,
-     "distance_pct": 6.23,
-     "size_usd": 18646906,
+     "side": "long",
+     "price": 24899.1,
+     "distance_pct": -47.82,
+     "size_usd": 5977250,
      "wallets": 1,
-     "largest_wallet_usd": 18646906
+     "largest_wallet_usd": 5977250
     },
     {
-     "side": "short",
-     "price": 52372.8,
-     "distance_pct": 8.34,
-     "size_usd": 12147235,
-     "wallets": 2,
-     "largest_wallet_usd": 11402537
+     "side": "long",
+     "price": 22125.8,
+     "distance_pct": -53.63,
+     "size_usd": 20383611,
+     "wallets": 4,
+     "largest_wallet_usd": 9586802
     },
     {
-     "side": "short",
-     "price": 53755.0,
-     "distance_pct": 11.2,
-     "size_usd": 1448280,
+     "side": "long",
+     "price": 20416.2,
+     "distance_pct": -57.21,
+     "size_usd": 3158100,
      "wallets": 1,
-     "largest_wallet_usd": 1448280
+     "largest_wallet_usd": 3158100
     },
     {
-     "side": "short",
-     "price": 55297.0,
-     "distance_pct": 14.39,
-     "size_usd": 14825527,
-     "wallets": 2,
-     "largest_wallet_usd": 12842513
-    },
-    {
-     "side": "short",
-     "price": 57224.1,
-     "distance_pct": 18.38,
-     "size_usd": 20317853,
+     "side": "long",
+     "price": 16671.4,
+     "distance_pct": -65.06,
+     "size_usd": 9544000,
      "wallets": 1,
-     "largest_wallet_usd": 20317853
+     "largest_wallet_usd": 9544000
     },
     {
-     "side": "short",
-     "price": 58131.3,
-     "distance_pct": 20.26,
-     "size_usd": 7483603,
+     "side": "long",
+     "price": 14164.1,
+     "distance_pct": -70.32,
+     "size_usd": 15365688,
      "wallets": 1,
-     "largest_wallet_usd": 7483603
+     "largest_wallet_usd": 15365688
     },
     {
-     "side": "short",
-     "price": 59446.5,
-     "distance_pct": 22.98,
-     "size_usd": 81421870,
+     "side": "long",
+     "price": 7221.1,
+     "distance_pct": -84.87,
+     "size_usd": 1994030,
      "wallets": 1,
-     "largest_wallet_usd": 81421870
+     "largest_wallet_usd": 1994030
     },
     {
-     "side": "short",
-     "price": 60075.6,
-     "distance_pct": 24.28,
-     "size_usd": 27635245,
+     "side": "long",
+     "price": 6435.79,
+     "distance_pct": -86.51,
+     "size_usd": 4479685,
      "wallets": 1,
-     "largest_wallet_usd": 27635245
+     "largest_wallet_usd": 4479685
     },
     {
      "side": "short",
-     "price": 62257.8,
-     "distance_pct": 28.79,
-     "size_usd": 125248545,
+     "price": 51352.8,
+     "distance_pct": 7.62,
+     "size_usd": 18482991,
+     "wallets": 1,
+     "largest_wallet_usd": 18482991
+    },
+    {
+     "side": "short",
+     "price": 52354.1,
+     "distance_pct": 9.72,
+     "size_usd": 11315408,
+     "wallets": 1,
+     "largest_wallet_usd": 11315408
+    },
+    {
+     "side": "short",
+     "price": 52668.9,
+     "distance_pct": 10.38,
+     "size_usd": 736905,
+     "wallets": 1,
+     "largest_wallet_usd": 736905
+    },
+    {
+     "side": "short",
+     "price": 53755.6,
+     "distance_pct": 12.66,
+     "size_usd": 1438080,
+     "wallets": 1,
+     "largest_wallet_usd": 1438080
+    },
+    {
+     "side": "short",
+     "price": 54701.1,
+     "distance_pct": 14.64,
+     "size_usd": 12726263,
+     "wallets": 1,
+     "largest_wallet_usd": 12726263
+    },
+    {
+     "side": "short",
+     "price": 55669.3,
+     "distance_pct": 16.67,
+     "size_usd": 1968926,
+     "wallets": 1,
+     "largest_wallet_usd": 1968926
+    },
+    {
+     "side": "short",
+     "price": 57239.3,
+     "distance_pct": 19.96,
+     "size_usd": 7424550,
+     "wallets": 1,
+     "largest_wallet_usd": 7424550
+    },
+    {
+     "side": "short",
+     "price": 57284.4,
+     "distance_pct": 20.05,
+     "size_usd": 20087480,
+     "wallets": 1,
+     "largest_wallet_usd": 20087480
+    },
+    {
+     "side": "short",
+     "price": 59348.9,
+     "distance_pct": 24.38,
+     "size_usd": 80782694,
+     "wallets": 1,
+     "largest_wallet_usd": 80782694
+    },
+    {
+     "side": "short",
+     "price": 60600.8,
+     "distance_pct": 27.0,
+     "size_usd": 54240649,
+     "wallets": 4,
+     "largest_wallet_usd": 27351437
+    },
+    {
+     "side": "short",
+     "price": 62901.6,
+     "distance_pct": 31.83,
+     "size_usd": 120324685,
      "wallets": 7,
-     "largest_wallet_usd": 53490695
+     "largest_wallet_usd": 53067502
     },
     {
      "side": "short",
-     "price": 64042.1,
-     "distance_pct": 32.48,
-     "size_usd": 42604233,
-     "wallets": 6,
-     "largest_wallet_usd": 14482714
+     "price": 64963.6,
+     "distance_pct": 36.15,
+     "size_usd": 31962818,
+     "wallets": 5,
+     "largest_wallet_usd": 14347992
     },
     {
      "side": "short",
-     "price": 66849.6,
-     "distance_pct": 38.29,
-     "size_usd": 57980576,
-     "wallets": 3,
-     "largest_wallet_usd": 44549880
-    },
-    {
-     "side": "short",
-     "price": 69200.4,
-     "distance_pct": 43.15,
-     "size_usd": 24496353,
+     "price": 67421.1,
+     "distance_pct": 41.3,
+     "size_usd": 52693489,
      "wallets": 4,
-     "largest_wallet_usd": 15934380
+     "largest_wallet_usd": 44118101
     },
     {
      "side": "short",
-     "price": 72088.7,
-     "distance_pct": 49.13,
-     "size_usd": 18073776,
+     "price": 69349.4,
+     "distance_pct": 45.34,
+     "size_usd": 15791160,
+     "wallets": 1,
+     "largest_wallet_usd": 15791160
+    },
+    {
+     "side": "short",
+     "price": 73130.8,
+     "distance_pct": 53.26,
+     "size_usd": 17424407,
+     "wallets": 3,
+     "largest_wallet_usd": 10561931
+    },
+    {
+     "side": "short",
+     "price": 74593.6,
+     "distance_pct": 56.33,
+     "size_usd": 10734725,
      "wallets": 2,
-     "largest_wallet_usd": 10656739
+     "largest_wallet_usd": 8441381
     },
     {
      "side": "short",
-     "price": 73773.3,
-     "distance_pct": 52.62,
-     "size_usd": 15439806,
+     "price": 77845.6,
+     "distance_pct": 63.15,
+     "size_usd": 9981793,
      "wallets": 3,
-     "largest_wallet_usd": 8520675
+     "largest_wallet_usd": 7186200
     },
     {
      "side": "short",
-     "price": 76588.2,
-     "distance_pct": 58.44,
-     "size_usd": 10452509,
-     "wallets": 3,
-     "largest_wallet_usd": 7243950
+     "price": 79922.6,
+     "distance_pct": 67.5,
+     "size_usd": 6290614,
+     "wallets": 2,
+     "largest_wallet_usd": 5508864
     },
     {
      "side": "short",
-     "price": 77345.9,
-     "distance_pct": 60.01,
-     "size_usd": 791693,
+     "price": 83084.0,
+     "distance_pct": 74.12,
+     "size_usd": 59169943,
+     "wallets": 2,
+     "largest_wallet_usd": 52587012
+    },
+    {
+     "side": "short",
+     "price": 85330.4,
+     "distance_pct": 78.83,
+     "size_usd": 6130489,
      "wallets": 1,
-     "largest_wallet_usd": 791693
+     "largest_wallet_usd": 6130489
     },
     {
      "side": "short",
-     "price": 82663.6,
-     "distance_pct": 71.01,
-     "size_usd": 65522736,
-     "wallets": 3,
-     "largest_wallet_usd": 52645497
+     "price": 87119.5,
+     "distance_pct": 82.58,
+     "size_usd": 3989074,
+     "wallets": 2,
+     "largest_wallet_usd": 2901316
     },
     {
      "side": "short",
-     "price": 86586.7,
-     "distance_pct": 79.12,
-     "size_usd": 1099095,
-     "wallets": 1,
-     "largest_wallet_usd": 1099095
+     "price": 89486.6,
+     "distance_pct": 87.54,
+     "size_usd": 9486917,
+     "wallets": 2,
+     "largest_wallet_usd": 5662037
     },
     {
      "side": "short",
-     "price": 88529.3,
-     "distance_pct": 83.14,
-     "size_usd": 12476870,
-     "wallets": 3,
-     "largest_wallet_usd": 5726650
+     "price": 93694.0,
+     "distance_pct": 96.36,
+     "size_usd": 2518535,
+     "wallets": 2,
+     "largest_wallet_usd": 2178014
     },
     {
      "side": "short",
-     "price": 95689.2,
-     "distance_pct": 97.95,
-     "size_usd": 15540994,
-     "wallets": 4,
-     "largest_wallet_usd": 11746408
-    },
-    {
-     "side": "short",
-     "price": 143935.0,
-     "distance_pct": 197.76,
-     "size_usd": 105465922,
-     "wallets": 28,
-     "largest_wallet_usd": 19317200
+     "price": 145780.0,
+     "distance_pct": 205.52,
+     "size_usd": 112189019,
+     "wallets": 32,
+     "largest_wallet_usd": 19163200
     }
    ]
   },
   "ETH": {
-   "price": 1548.75,
-   "open_interest_usd": 1010005692,
-   "whale_long_usd": 225338541,
-   "whale_short_usd": 290978147,
-   "vault_long_usd": 3376523,
+   "price": 1523.65,
+   "open_interest_usd": 999291004,
+   "whale_long_usd": 235061559,
+   "whale_short_usd": 282247665,
+   "vault_long_usd": 3351158,
    "vault_short_usd": 0,
-   "long_coverage_pct": 22.31,
-   "short_coverage_pct": 28.81,
-   "long_wallets": 31,
+   "long_coverage_pct": 23.52,
+   "short_coverage_pct": 28.24,
+   "long_wallets": 34,
    "short_wallets": 37,
-   "positions_without_liq_price": 11,
+   "positions_without_liq_price": 13,
    "levels": [
     {
      "side": "long",
-     "price": 1180.19,
-     "distance_pct": -23.8,
-     "size_usd": 2631430,
+     "price": 1333.0,
+     "distance_pct": -12.51,
+     "size_usd": 10691100,
      "wallets": 1,
-     "largest_wallet_usd": 2631430
+     "largest_wallet_usd": 10691100
     },
     {
      "side": "long",
-     "price": 1143.84,
-     "distance_pct": -26.14,
-     "size_usd": 11647294,
-     "wallets": 2,
-     "largest_wallet_usd": 9872226
+     "price": 1180.21,
+     "distance_pct": -22.54,
+     "size_usd": 2593690,
+     "wallets": 1,
+     "largest_wallet_usd": 2593690
     },
     {
      "side": "long",
-     "price": 1064.38,
-     "distance_pct": -31.27,
-     "size_usd": 18232381,
-     "wallets": 2,
-     "largest_wallet_usd": 12420570
-    },
-    {
-     "side": "long",
-     "price": 888.573,
-     "distance_pct": -42.63,
-     "size_usd": 68824152,
-     "wallets": 6,
-     "largest_wallet_usd": 21660795
-    },
-    {
-     "side": "long",
-     "price": 835.164,
-     "distance_pct": -46.07,
-     "size_usd": 44728553,
-     "wallets": 5,
-     "largest_wallet_usd": 12423264
-    },
-    {
-     "side": "long",
-     "price": 444.079,
-     "distance_pct": -71.33,
-     "size_usd": 46774340,
-     "wallets": 2,
-     "largest_wallet_usd": 36721461
-    },
-    {
-     "side": "long",
-     "price": 387.141,
-     "distance_pct": -75.0,
-     "size_usd": 1199081,
-     "wallets": 1,
-     "largest_wallet_usd": 1199081
-    },
-    {
-     "side": "long",
-     "price": 117.72,
-     "distance_pct": -92.4,
-     "size_usd": 3102640,
-     "wallets": 1,
-     "largest_wallet_usd": 3102640
-    },
-    {
-     "side": "short",
-     "price": 1779.91,
-     "distance_pct": 14.93,
-     "size_usd": 25097117,
-     "wallets": 1,
-     "largest_wallet_usd": 25097117
-    },
-    {
-     "side": "short",
-     "price": 1783.54,
-     "distance_pct": 15.16,
-     "size_usd": 19269063,
-     "wallets": 2,
-     "largest_wallet_usd": 14942397
-    },
-    {
-     "side": "short",
-     "price": 1843.27,
-     "distance_pct": 19.02,
-     "size_usd": 8725810,
-     "wallets": 1,
-     "largest_wallet_usd": 8725810
-    },
-    {
-     "side": "short",
-     "price": 1867.73,
-     "distance_pct": 20.6,
-     "size_usd": 12657939,
-     "wallets": 1,
-     "largest_wallet_usd": 12657939
-    },
-    {
-     "side": "short",
-     "price": 1914.16,
-     "distance_pct": 23.59,
-     "size_usd": 6193600,
-     "wallets": 1,
-     "largest_wallet_usd": 6193600
-    },
-    {
-     "side": "short",
-     "price": 1971.87,
-     "distance_pct": 27.32,
-     "size_usd": 24054158,
-     "wallets": 1,
-     "largest_wallet_usd": 24054158
-    },
-    {
-     "side": "short",
-     "price": 2064.24,
-     "distance_pct": 33.28,
-     "size_usd": 9638777,
-     "wallets": 1,
-     "largest_wallet_usd": 9638777
-    },
-    {
-     "side": "short",
-     "price": 2401.93,
-     "distance_pct": 55.09,
-     "size_usd": 6177600,
-     "wallets": 1,
-     "largest_wallet_usd": 6177600
-    },
-    {
-     "side": "short",
-     "price": 2521.9,
-     "distance_pct": 62.83,
-     "size_usd": 66153545,
+     "price": 1101.69,
+     "distance_pct": -27.69,
+     "size_usd": 23763078,
      "wallets": 3,
-     "largest_wallet_usd": 58871468
+     "largest_wallet_usd": 12252551
     },
     {
-     "side": "short",
-     "price": 2871.22,
-     "distance_pct": 85.39,
-     "size_usd": 552502,
+     "side": "long",
+     "price": 1024.68,
+     "distance_pct": -32.75,
+     "size_usd": 5722324,
      "wallets": 1,
-     "largest_wallet_usd": 552502
+     "largest_wallet_usd": 5722324
     },
     {
-     "side": "short",
-     "price": 2978.46,
-     "distance_pct": 92.31,
-     "size_usd": 1859108,
+     "side": "long",
+     "price": 876.633,
+     "distance_pct": -42.46,
+     "size_usd": 93330352,
+     "wallets": 9,
+     "largest_wallet_usd": 21384995
+    },
+    {
+     "side": "long",
+     "price": 816.339,
+     "distance_pct": -46.42,
+     "size_usd": 18640451,
+     "wallets": 2,
+     "largest_wallet_usd": 12251997
+    },
+    {
+     "side": "long",
+     "price": 521.169,
+     "distance_pct": -65.79,
+     "size_usd": 9929882,
      "wallets": 1,
-     "largest_wallet_usd": 1859108
+     "largest_wallet_usd": 9929882
+    },
+    {
+     "side": "long",
+     "price": 456.445,
+     "distance_pct": -70.04,
+     "size_usd": 36155933,
+     "wallets": 1,
+     "largest_wallet_usd": 36155933
+    },
+    {
+     "side": "long",
+     "price": 354.317,
+     "distance_pct": -76.75,
+     "size_usd": 1183483,
+     "wallets": 1,
+     "largest_wallet_usd": 1183483
+    },
+    {
+     "side": "long",
+     "price": 182.776,
+     "distance_pct": -88.0,
+     "size_usd": 3056000,
+     "wallets": 1,
+     "largest_wallet_usd": 3056000
     },
     {
      "side": "short",
-     "price": 4369.25,
-     "distance_pct": 182.11,
-     "size_usd": 110598927,
+     "price": 1781.84,
+     "distance_pct": 16.95,
+     "size_usd": 24764393,
+     "wallets": 1,
+     "largest_wallet_usd": 24764393
+    },
+    {
+     "side": "short",
+     "price": 1783.56,
+     "distance_pct": 17.06,
+     "size_usd": 19007074,
+     "wallets": 2,
+     "largest_wallet_usd": 14747028
+    },
+    {
+     "side": "short",
+     "price": 1840.4,
+     "distance_pct": 20.79,
+     "size_usd": 21056787,
+     "wallets": 2,
+     "largest_wallet_usd": 12458434
+    },
+    {
+     "side": "short",
+     "price": 1909.28,
+     "distance_pct": 25.31,
+     "size_usd": 29783019,
+     "wallets": 2,
+     "largest_wallet_usd": 23689019
+    },
+    {
+     "side": "short",
+     "price": 2077.47,
+     "distance_pct": 36.35,
+     "size_usd": 9508945,
+     "wallets": 1,
+     "largest_wallet_usd": 9508945
+    },
+    {
+     "side": "short",
+     "price": 2394.43,
+     "distance_pct": 57.15,
+     "size_usd": 6109600,
+     "wallets": 1,
+     "largest_wallet_usd": 6109600
+    },
+    {
+     "side": "short",
+     "price": 2535.81,
+     "distance_pct": 66.43,
+     "size_usd": 65664235,
+     "wallets": 3,
+     "largest_wallet_usd": 58470369
+    },
+    {
+     "side": "short",
+     "price": 3033.33,
+     "distance_pct": 99.08,
+     "size_usd": 2376984,
+     "wallets": 2,
+     "largest_wallet_usd": 1833167
+    },
+    {
+     "side": "short",
+     "price": 4604.13,
+     "distance_pct": 202.18,
+     "size_usd": 103976629,
      "wallets": 23,
-     "largest_wallet_usd": 21658770
+     "largest_wallet_usd": 21349080
     }
    ]
   },
   "SOL": {
-   "price": 59.0175,
-   "open_interest_usd": 287392882,
-   "whale_long_usd": 62995240,
-   "whale_short_usd": 82466393,
-   "vault_long_usd": 296816,
+   "price": 58.1405,
+   "open_interest_usd": 281513417,
+   "whale_long_usd": 62090019,
+   "whale_short_usd": 80753301,
+   "vault_long_usd": 292751,
    "vault_short_usd": 0,
-   "long_coverage_pct": 21.92,
+   "long_coverage_pct": 22.06,
    "short_coverage_pct": 28.69,
    "long_wallets": 14,
-   "short_wallets": 23,
+   "short_wallets": 22,
    "positions_without_liq_price": 10,
    "levels": [
     {
      "side": "long",
-     "price": 37.0791,
-     "distance_pct": -37.17,
-     "size_usd": 11167509,
+     "price": 37.1092,
+     "distance_pct": -36.17,
+     "size_usd": 11016879,
      "wallets": 1,
-     "largest_wallet_usd": 11167509
+     "largest_wallet_usd": 11016879
     },
     {
      "side": "long",
-     "price": 34.7182,
-     "distance_pct": -41.17,
-     "size_usd": 22623371,
+     "price": 34.7176,
+     "distance_pct": -40.29,
+     "size_usd": 22274983,
      "wallets": 1,
-     "largest_wallet_usd": 22623371
+     "largest_wallet_usd": 22274983
     },
     {
      "side": "long",
-     "price": 30.2388,
-     "distance_pct": -48.76,
-     "size_usd": 3114828,
+     "price": 30.2382,
+     "distance_pct": -47.99,
+     "size_usd": 3073708,
      "wallets": 1,
-     "largest_wallet_usd": 3114828
+     "largest_wallet_usd": 3073708
     },
     {
      "side": "long",
-     "price": 24.2706,
-     "distance_pct": -58.88,
-     "size_usd": 5890900,
+     "price": 25.8232,
+     "distance_pct": -55.58,
+     "size_usd": 5805300,
      "wallets": 1,
-     "largest_wallet_usd": 5890900
+     "largest_wallet_usd": 5805300
     },
     {
      "side": "short",
-     "price": 67.6804,
-     "distance_pct": 14.68,
-     "size_usd": 3197209,
+     "price": 68.0209,
+     "distance_pct": 16.99,
+     "size_usd": 3150290,
      "wallets": 1,
-     "largest_wallet_usd": 3197209
+     "largest_wallet_usd": 3150290
     },
     {
      "side": "short",
-     "price": 87.7835,
-     "distance_pct": 48.74,
-     "size_usd": 3522305,
+     "price": 87.3535,
+     "distance_pct": 50.25,
+     "size_usd": 3476819,
      "wallets": 1,
-     "largest_wallet_usd": 3522305
+     "largest_wallet_usd": 3476819
     },
     {
      "side": "short",
-     "price": 99.285,
-     "distance_pct": 68.23,
-     "size_usd": 9597454,
+     "price": 94.6775,
+     "distance_pct": 62.84,
+     "size_usd": 9460819,
      "wallets": 1,
-     "largest_wallet_usd": 9597454
+     "largest_wallet_usd": 9460819
     },
     {
      "side": "short",
-     "price": 112.53,
-     "distance_pct": 90.67,
-     "size_usd": 321913,
+     "price": 115.725,
+     "distance_pct": 99.04,
+     "size_usd": 317739,
      "wallets": 1,
-     "largest_wallet_usd": 321913
+     "largest_wallet_usd": 317739
     },
     {
      "side": "short",
-     "price": 212.653,
-     "distance_pct": 260.32,
-     "size_usd": 65827511,
-     "wallets": 19,
-     "largest_wallet_usd": 14286498
+     "price": 217.126,
+     "distance_pct": 273.45,
+     "size_usd": 64347633,
+     "wallets": 18,
+     "largest_wallet_usd": 14057271
     }
    ]
   },
   "HYPE": {
-   "price": 68.2065,
-   "open_interest_usd": 1288453374,
-   "whale_long_usd": 377990333,
-   "whale_short_usd": 251229796,
-   "vault_long_usd": 6482391,
+   "price": 67.4505,
+   "open_interest_usd": 1275270841,
+   "whale_long_usd": 376249141,
+   "whale_short_usd": 249497178,
+   "vault_long_usd": 6637479,
    "vault_short_usd": 0,
-   "long_coverage_pct": 29.34,
-   "short_coverage_pct": 19.5,
+   "long_coverage_pct": 29.5,
+   "short_coverage_pct": 19.56,
    "long_wallets": 50,
-   "short_wallets": 59,
+   "short_wallets": 60,
    "positions_without_liq_price": 19,
    "levels": [
     {
      "side": "long",
-     "price": 59.2364,
-     "distance_pct": -13.15,
-     "size_usd": 94070608,
+     "price": 59.2373,
+     "distance_pct": -12.18,
+     "size_usd": 93304684,
      "wallets": 1,
-     "largest_wallet_usd": 94070608
+     "largest_wallet_usd": 93304684
     },
     {
      "side": "long",
-     "price": 57.9549,
-     "distance_pct": -15.03,
-     "size_usd": 25010032,
+     "price": 58.5204,
+     "distance_pct": -13.24,
+     "size_usd": 4899606,
+     "wallets": 1,
+     "largest_wallet_usd": 4899606
+    },
+    {
+     "side": "long",
+     "price": 57.9567,
+     "distance_pct": -14.08,
+     "size_usd": 19846054,
+     "wallets": 1,
+     "largest_wallet_usd": 19846054
+    },
+    {
+     "side": "long",
+     "price": 55.3399,
+     "distance_pct": -17.95,
+     "size_usd": 1221292,
+     "wallets": 1,
+     "largest_wallet_usd": 1221292
+    },
+    {
+     "side": "long",
+     "price": 52.0027,
+     "distance_pct": -22.9,
+     "size_usd": 2704026,
+     "wallets": 1,
+     "largest_wallet_usd": 2704026
+    },
+    {
+     "side": "long",
+     "price": 48.5305,
+     "distance_pct": -28.05,
+     "size_usd": 15838087,
+     "wallets": 1,
+     "largest_wallet_usd": 15838087
+    },
+    {
+     "side": "long",
+     "price": 44.5696,
+     "distance_pct": -33.92,
+     "size_usd": 67818844,
+     "wallets": 5,
+     "largest_wallet_usd": 30367350
+    },
+    {
+     "side": "long",
+     "price": 42.6437,
+     "distance_pct": -36.78,
+     "size_usd": 31211826,
+     "wallets": 4,
+     "largest_wallet_usd": 23748768
+    },
+    {
+     "side": "long",
+     "price": 39.373,
+     "distance_pct": -41.63,
+     "size_usd": 32892160,
      "wallets": 2,
-     "largest_wallet_usd": 20064147
+     "largest_wallet_usd": 30528190
     },
     {
      "side": "long",
-     "price": 55.339,
-     "distance_pct": -18.87,
-     "size_usd": 1230115,
+     "price": 35.7713,
+     "distance_pct": -46.97,
+     "size_usd": 2710101,
      "wallets": 1,
-     "largest_wallet_usd": 1230115
+     "largest_wallet_usd": 2710101
     },
     {
      "side": "long",
-     "price": 52.0018,
-     "distance_pct": -23.76,
-     "size_usd": 2723627,
-     "wallets": 1,
-     "largest_wallet_usd": 2723627
+     "price": 31.5712,
+     "distance_pct": -53.19,
+     "size_usd": 2704005,
+     "wallets": 2,
+     "largest_wallet_usd": 1961953
     },
     {
      "side": "long",
-     "price": 50.6603,
-     "distance_pct": -25.73,
-     "size_usd": 15946386,
-     "wallets": 1,
-     "largest_wallet_usd": 15946386
+     "price": 25.6462,
+     "distance_pct": -61.98,
+     "size_usd": 15974840,
+     "wallets": 2,
+     "largest_wallet_usd": 15502529
     },
     {
      "side": "long",
-     "price": 44.5723,
-     "distance_pct": -34.65,
-     "size_usd": 31997876,
+     "price": 22.7164,
+     "distance_pct": -66.32,
+     "size_usd": 12614019,
      "wallets": 3,
-     "largest_wallet_usd": 30658950
+     "largest_wallet_usd": 7286886
     },
     {
      "side": "long",
-     "price": 43.214,
-     "distance_pct": -36.64,
-     "size_usd": 67904883,
-     "wallets": 6,
-     "largest_wallet_usd": 23943767
-    },
-    {
-     "side": "long",
-     "price": 39.5238,
-     "distance_pct": -42.05,
-     "size_usd": 30744923,
-     "wallets": 1,
-     "largest_wallet_usd": 30744923
-    },
-    {
-     "side": "long",
-     "price": 36.5353,
-     "distance_pct": -46.43,
-     "size_usd": 5115429,
-     "wallets": 2,
-     "largest_wallet_usd": 2733924
-    },
-    {
-     "side": "long",
-     "price": 31.5698,
-     "distance_pct": -53.71,
-     "size_usd": 2725945,
-     "wallets": 2,
-     "largest_wallet_usd": 1978389
-    },
-    {
-     "side": "long",
-     "price": 24.3653,
-     "distance_pct": -64.28,
-     "size_usd": 23484613,
+     "price": 14.8995,
+     "distance_pct": -77.91,
+     "size_usd": 27824977,
      "wallets": 3,
-     "largest_wallet_usd": 15672890
+     "largest_wallet_usd": 17823993
     },
     {
      "side": "long",
-     "price": 22.9336,
-     "distance_pct": -66.38,
-     "size_usd": 5365855,
-     "wallets": 2,
-     "largest_wallet_usd": 3993374
+     "price": 10.4819,
+     "distance_pct": -84.46,
+     "size_usd": 6758600,
+     "wallets": 1,
+     "largest_wallet_usd": 6758600
     },
     {
      "side": "long",
-     "price": 15.3236,
-     "distance_pct": -77.53,
-     "size_usd": 1564658,
+     "price": 9.11755,
+     "distance_pct": -86.48,
+     "size_usd": 2630428,
      "wallets": 1,
-     "largest_wallet_usd": 1564658
+     "largest_wallet_usd": 2630428
     },
     {
      "side": "long",
-     "price": 11.9577,
-     "distance_pct": -82.47,
-     "size_usd": 23796209,
-     "wallets": 2,
-     "largest_wallet_usd": 16993909
-    },
-    {
-     "side": "long",
-     "price": 8.85442,
-     "distance_pct": -87.02,
-     "size_usd": 11153302,
-     "wallets": 2,
-     "largest_wallet_usd": 8500538
-    },
-    {
-     "side": "long",
-     "price": 0.239806,
-     "distance_pct": -99.65,
-     "size_usd": 1867482,
+     "price": 3.25183,
+     "distance_pct": -95.18,
+     "size_usd": 1848125,
      "wallets": 1,
-     "largest_wallet_usd": 1867482
+     "largest_wallet_usd": 1848125
     },
     {
      "side": "short",
-     "price": 81.4105,
-     "distance_pct": 19.36,
-     "size_usd": 11994130,
+     "price": 81.0281,
+     "distance_pct": 20.13,
+     "size_usd": 11918311,
      "wallets": 1,
-     "largest_wallet_usd": 11994130
+     "largest_wallet_usd": 11918311
     },
     {
      "side": "short",
-     "price": 83.3789,
-     "distance_pct": 22.24,
-     "size_usd": 23224192,
+     "price": 82.5548,
+     "distance_pct": 22.39,
+     "size_usd": 23028653,
      "wallets": 1,
-     "largest_wallet_usd": 23224192
+     "largest_wallet_usd": 23028653
     },
     {
      "side": "short",
-     "price": 86.4315,
-     "distance_pct": 26.72,
-     "size_usd": 29284025,
+     "price": 85.9612,
+     "distance_pct": 27.44,
+     "size_usd": 29068510,
      "wallets": 2,
-     "largest_wallet_usd": 22467225
+     "largest_wallet_usd": 22313610
     },
     {
      "side": "short",
-     "price": 90.2746,
-     "distance_pct": 32.35,
-     "size_usd": 8319228,
+     "price": 90.3246,
+     "distance_pct": 33.91,
+     "size_usd": 8258806,
      "wallets": 2,
-     "largest_wallet_usd": 6904082
+     "largest_wallet_usd": 6855102
     },
     {
      "side": "short",
-     "price": 95.2994,
-     "distance_pct": 39.72,
-     "size_usd": 4291838,
+     "price": 95.9151,
+     "distance_pct": 42.2,
+     "size_usd": 14283648,
+     "wallets": 2,
+     "largest_wallet_usd": 10020014
+    },
+    {
+     "side": "short",
+     "price": 99.1465,
+     "distance_pct": 46.99,
+     "size_usd": 6963933,
      "wallets": 1,
-     "largest_wallet_usd": 4291838
+     "largest_wallet_usd": 6963933
     },
     {
      "side": "short",
-     "price": 97.109,
-     "distance_pct": 42.37,
-     "size_usd": 17117079,
-     "wallets": 2,
-     "largest_wallet_usd": 10103912
-    },
-    {
-     "side": "short",
-     "price": 102.093,
-     "distance_pct": 49.68,
-     "size_usd": 5791305,
-     "wallets": 1,
-     "largest_wallet_usd": 5791305
-    },
-    {
-     "side": "short",
-     "price": 103.983,
-     "distance_pct": 52.45,
-     "size_usd": 3917758,
-     "wallets": 2,
-     "largest_wallet_usd": 2555757
-    },
-    {
-     "side": "short",
-     "price": 107.64,
-     "distance_pct": 57.81,
-     "size_usd": 10902546,
-     "wallets": 2,
-     "largest_wallet_usd": 7917928
-    },
-    {
-     "side": "short",
-     "price": 111.609,
-     "distance_pct": 63.63,
-     "size_usd": 7083318,
-     "wallets": 2,
-     "largest_wallet_usd": 6477387
-    },
-    {
-     "side": "short",
-     "price": 117.05,
-     "distance_pct": 71.61,
-     "size_usd": 9853786,
-     "wallets": 2,
-     "largest_wallet_usd": 5772781
-    },
-    {
-     "side": "short",
-     "price": 121.263,
-     "distance_pct": 77.79,
-     "size_usd": 14008094,
-     "wallets": 2,
-     "largest_wallet_usd": 9698164
-    },
-    {
-     "side": "short",
-     "price": 125.471,
-     "distance_pct": 83.96,
-     "size_usd": 32511271,
+     "price": 102.519,
+     "distance_pct": 51.99,
+     "size_usd": 9626366,
      "wallets": 3,
-     "largest_wallet_usd": 29528694
+     "largest_wallet_usd": 5737500
     },
     {
      "side": "short",
-     "price": 129.203,
-     "distance_pct": 89.43,
-     "size_usd": 9695600,
+     "price": 105.142,
+     "distance_pct": 55.88,
+     "size_usd": 2958830,
+     "wallets": 1,
+     "largest_wallet_usd": 2958830
+    },
+    {
+     "side": "short",
+     "price": 108.487,
+     "distance_pct": 60.84,
+     "size_usd": 8452491,
      "wallets": 2,
-     "largest_wallet_usd": 6186637
+     "largest_wallet_usd": 7851663
     },
     {
      "side": "short",
-     "price": 131.275,
-     "distance_pct": 92.47,
-     "size_usd": 6010653,
+     "price": 113.447,
+     "distance_pct": 68.19,
+     "size_usd": 6418107,
+     "wallets": 1,
+     "largest_wallet_usd": 6418107
+    },
+    {
+     "side": "short",
+     "price": 116.689,
+     "distance_pct": 73.0,
+     "size_usd": 9787434,
      "wallets": 2,
-     "largest_wallet_usd": 4785245
+     "largest_wallet_usd": 5735105
     },
     {
      "side": "short",
-     "price": 315.594,
-     "distance_pct": 362.7,
-     "size_usd": 57224975,
-     "wallets": 32,
-     "largest_wallet_usd": 5189772
+     "price": 120.81,
+     "distance_pct": 79.11,
+     "size_usd": 13886809,
+     "wallets": 2,
+     "largest_wallet_usd": 9607099
+    },
+    {
+     "side": "short",
+     "price": 122.686,
+     "distance_pct": 81.89,
+     "size_usd": 3480522,
+     "wallets": 1,
+     "largest_wallet_usd": 3480522
+    },
+    {
+     "side": "short",
+     "price": 127.293,
+     "distance_pct": 88.72,
+     "size_usd": 32217893,
+     "wallets": 3,
+     "largest_wallet_usd": 29258452
+    },
+    {
+     "side": "short",
+     "price": 129.895,
+     "distance_pct": 92.58,
+     "size_usd": 7359589,
+     "wallets": 2,
+     "largest_wallet_usd": 6142264
+    },
+    {
+     "side": "short",
+     "price": 133.819,
+     "distance_pct": 98.4,
+     "size_usd": 4735644,
+     "wallets": 1,
+     "largest_wallet_usd": 4735644
+    },
+    {
+     "side": "short",
+     "price": 322.101,
+     "distance_pct": 377.54,
+     "size_usd": 57051631,
+     "wallets": 33,
+     "largest_wallet_usd": 5144479
     }
    ]
   },
   "ZEC": {
-   "price": 778.975,
-   "open_interest_usd": 289119972,
-   "whale_long_usd": 25731406,
-   "whale_short_usd": 77480174,
-   "vault_long_usd": 513481,
+   "price": 767.15,
+   "open_interest_usd": 282216599,
+   "whale_long_usd": 26513060,
+   "whale_short_usd": 77222041,
+   "vault_long_usd": 506610,
    "vault_short_usd": 0,
-   "long_coverage_pct": 8.9,
-   "short_coverage_pct": 26.8,
+   "long_coverage_pct": 9.39,
+   "short_coverage_pct": 27.36,
    "long_wallets": 19,
-   "short_wallets": 33,
+   "short_wallets": 34,
    "positions_without_liq_price": 16,
    "levels": [
     {
      "side": "long",
-     "price": 579.005,
-     "distance_pct": -25.67,
-     "size_usd": 2069961,
+     "price": 579.003,
+     "distance_pct": -24.53,
+     "size_usd": 2044170,
      "wallets": 2,
-     "largest_wallet_usd": 1556480
+     "largest_wallet_usd": 1537560
     },
     {
      "side": "long",
-     "price": 372.548,
-     "distance_pct": -52.17,
-     "size_usd": 1558060,
+     "price": 393.443,
+     "distance_pct": -48.71,
+     "size_usd": 1536631,
      "wallets": 1,
-     "largest_wallet_usd": 1558060
+     "largest_wallet_usd": 1536631
     },
     {
      "side": "short",
-     "price": 864.371,
-     "distance_pct": 10.96,
-     "size_usd": 787083,
+     "price": 864.37,
+     "distance_pct": 12.67,
+     "size_usd": 778417,
      "wallets": 1,
-     "largest_wallet_usd": 787083
+     "largest_wallet_usd": 778417
     },
     {
      "side": "short",
-     "price": 1307.72,
-     "distance_pct": 67.88,
-     "size_usd": 6092811,
-     "wallets": 1,
-     "largest_wallet_usd": 6092811
-    },
-    {
-     "side": "short",
-     "price": 1333.81,
-     "distance_pct": 71.23,
-     "size_usd": 3644037,
-     "wallets": 1,
-     "largest_wallet_usd": 3644037
-    },
-    {
-     "side": "short",
-     "price": 1458.02,
-     "distance_pct": 87.17,
-     "size_usd": 6404192,
+     "price": 1332.11,
+     "distance_pct": 73.64,
+     "size_usd": 9615392,
      "wallets": 2,
-     "largest_wallet_usd": 5446560
+     "largest_wallet_usd": 6012605
     },
     {
      "side": "short",
-     "price": 3714.01,
-     "distance_pct": 376.78,
-     "size_usd": 60552051,
-     "wallets": 28,
-     "largest_wallet_usd": 8766460
+     "price": 1471.29,
+     "distance_pct": 91.79,
+     "size_usd": 5372500,
+     "wallets": 1,
+     "largest_wallet_usd": 5372500
+    },
+    {
+     "side": "short",
+     "price": 1510.9,
+     "distance_pct": 96.95,
+     "size_usd": 942637,
+     "wallets": 1,
+     "largest_wallet_usd": 942637
+    },
+    {
+     "side": "short",
+     "price": 3770.28,
+     "distance_pct": 391.47,
+     "size_usd": 60513096,
+     "wallets": 29,
+     "largest_wallet_usd": 8706304
     }
    ]
   },
   "SUI": {
-   "price": 0.55462,
-   "open_interest_usd": 12252890,
-   "whale_long_usd": 1910797,
-   "whale_short_usd": 1592629,
+   "price": 0.54287,
+   "open_interest_usd": 11363347,
+   "whale_long_usd": 1632570,
+   "whale_short_usd": 1072038,
    "vault_long_usd": 0,
    "vault_short_usd": 0,
-   "long_coverage_pct": 15.59,
-   "short_coverage_pct": 13.0,
-   "long_wallets": 2,
-   "short_wallets": 3,
-   "positions_without_liq_price": 2,
+   "long_coverage_pct": 14.37,
+   "short_coverage_pct": 9.43,
+   "long_wallets": 1,
+   "short_wallets": 2,
+   "positions_without_liq_price": 1,
    "levels": [
     {
      "side": "short",
-     "price": 5.06673,
-     "distance_pct": 813.55,
-     "size_usd": 1592629,
-     "wallets": 3,
-     "largest_wallet_usd": 556640
+     "price": 3.88023,
+     "distance_pct": 614.76,
+     "size_usd": 1072038,
+     "wallets": 2,
+     "largest_wallet_usd": 546704
     }
    ]
   }
